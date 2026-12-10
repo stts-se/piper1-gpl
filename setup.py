@@ -59,7 +59,7 @@ setup(
             "librosa<1",
         ],
         "dev": [
-            "black==24.8.0",
+            "black==26.10.1",
             "flake8==7.1.1",
             "mypy==1.14.0",
             "pylint==3.2.7",
